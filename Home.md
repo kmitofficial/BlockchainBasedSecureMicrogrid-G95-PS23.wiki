@@ -53,3 +53,14 @@ https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 > Go to frontend/src/hooks/metamaskconnection to change contract address
 
 ![WhatsApp Image 2024-01-27 at 12 48 03_b00f3d3e](https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23/assets/123074287/6aa2cf9a-6a5f-4c09-bc5e-1fc6df5bf28b)
+
+
+>Go to backend/routes/simulation.js to change the contract address
+
+![WhatsApp Image 2024-01-27 at 12 51 59_f92bdc09](https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23/assets/123074287/59c17d26-9ce2-466c-9351-5ba8623fdfd3)
+
+
+
+
+
+
