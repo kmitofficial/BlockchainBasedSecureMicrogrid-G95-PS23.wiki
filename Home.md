@@ -30,7 +30,7 @@ https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 * `cd BlockchainBasedSecureMicrogrid-G95-PS23`
 * `cd frontend`
 > To get npm modules for frontend part
-`npm i`
+* `npm i`
 > To start the application
 `npm start`
 
@@ -39,9 +39,9 @@ https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 * `cd backend`
 
 > To start npm modules for backend part
-`npm i`
+* `npm i`
 
 > To start backend server
-`npx nodemon server.js`
+* `npx nodemon server.js`
 
 
