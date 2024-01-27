@@ -6,13 +6,13 @@
 4. save&start
 5. Connect to Ganache
 6. Install Truffle
-![image](https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23/assets/123074287/7f7d887f-0b0c-41f2-a8d7-60c7dec156d2)
-
 7.Initialize truffle project
 `truffle init`
 8.Configure Truffle to Use Ganache
 9.Migrate Contracts
 10.Deploy the contract
+
+![WhatsApp Image 2024-01-27 at 09 54 38_5151b8d9](https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23/assets/123074287/4eb9b364-b7d1-4023-8fbe-723564d7628e)
 
 # Installing metamask:
 1. install metamask
