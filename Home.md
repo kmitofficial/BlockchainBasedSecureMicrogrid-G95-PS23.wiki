@@ -22,11 +22,22 @@
 5. Confirm connection
 
 # clone your project using following link:
+https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 
+# how to run frontend
+`cd BlockchainBasedSecureMicrogrid-G95-PS23`
+`cd frontend`
+> To get npm modules for frontend part
+`npm i`
+> To start the application
+`npm start`
 
-
-
-
-
+# how to run backend
+`cd BlockchainBasedSecureMicrogrid-G95-PS23`
+`cd backend`
+> To start npm modules for backend part
+`npm i`
+> To start backend server
+npx nodemon server.js
 
 
