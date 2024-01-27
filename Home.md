@@ -44,4 +44,7 @@ https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 > To start backend server
 * `npx nodemon server.js`
 
+> To deploy the smart contract
+* `cd BlockchainBasedSecureMicrogrid-G95-PS23`
+* `truffle deploy`
 
