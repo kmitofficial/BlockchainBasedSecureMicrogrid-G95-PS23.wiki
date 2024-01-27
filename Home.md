@@ -20,10 +20,10 @@
 3. Connect metamask to ganache
 4. Import accounts to metamask
 5. Confirm connection
+![WhatsApp Image 2024-01-27 at 11 29 37_80be7591](https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23/assets/123074287/b057785d-35aa-453e-b388-d3a946c6c8ba)
 
 # clone your project using following link:
 https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
-![WhatsApp Image 2024-01-27 at 11 29 37_80be7591](https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23/assets/123074287/b057785d-35aa-453e-b388-d3a946c6c8ba)
 
 # how to run frontend
 `cd BlockchainBasedSecureMicrogrid-G95-PS23`
