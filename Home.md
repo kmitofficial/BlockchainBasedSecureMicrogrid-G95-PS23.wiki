@@ -21,7 +21,7 @@
 4. Import accounts to metamask
 5. Confirm connection
 
-
+# clone your project using following link:
 
 
 
