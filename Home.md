@@ -48,3 +48,4 @@ https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 * `cd BlockchainBasedSecureMicrogrid-G95-PS23`
 * `truffle deploy`
 
+![WhatsApp Image 2024-01-27 at 12 42 51_f73cd080](https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23/assets/123074287/558a0083-9ddf-4076-bdf3-f140fa909355)
