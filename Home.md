@@ -32,7 +32,7 @@ https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 > To get npm modules for frontend part
 * `npm i`
 > To start the application
-`npm start`
+* `npm start`
 
 # how to run backend
 * `cd BlockchainBasedSecureMicrogrid-G95-PS23`
