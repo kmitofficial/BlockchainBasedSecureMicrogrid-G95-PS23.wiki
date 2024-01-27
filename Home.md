@@ -42,6 +42,6 @@ https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 * `npm i`
 
 > To start backend server
-* `npx nodemon server.js`
+`npx nodemon server.js`
 
 
