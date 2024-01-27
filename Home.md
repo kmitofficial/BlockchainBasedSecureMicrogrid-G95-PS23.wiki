@@ -37,9 +37,11 @@ https://github.com/kmitofficial/BlockchainBasedSecureMicrogrid-G95-PS23.git
 # how to run backend
 `cd BlockchainBasedSecureMicrogrid-G95-PS23`
 `cd backend`
+
 > To start npm modules for backend part
 `npm i`
+
 > To start backend server
-npx nodemon server.js
+`npx nodemon server.js`
 
 
